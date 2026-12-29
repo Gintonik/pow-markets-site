@@ -1,0 +1,21 @@
+{
+  "name": "Mt. Hood Timberline NO · 41.9cm",
+  "symbol": "POW-NO",
+  "description": "NO share in pow.markets market #11: Will Mt. Hood Timberline get at least 41.9 cm of new snow between 2026-12-10 08:00 and 2026-12-12 08:00 (America/Los_Angeles)? Pays 1 powUSD if NO. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/no.png",
+  "external_url": "https://pow.markets/m/?id=11",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "11"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Mt. Hood Timberline"
+    },
+    {
+      "trait_type": "Side",
+      "value": "NO"
+    }
+  ]
+}

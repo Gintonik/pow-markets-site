@@ -1,0 +1,21 @@
+{
+  "name": "Montana Snowbowl NO · 34.2cm",
+  "symbol": "POW-NO",
+  "description": "NO share in pow.markets market #19: Will Montana Snowbowl get at least 34.2 cm of new snow between 2026-12-18 08:00 and 2026-12-21 08:00 (America/Denver)? Pays 1 powUSD if NO. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/no.png",
+  "external_url": "https://pow.markets/m/?id=19",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "19"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Montana Snowbowl"
+    },
+    {
+      "trait_type": "Side",
+      "value": "NO"
+    }
+  ]
+}

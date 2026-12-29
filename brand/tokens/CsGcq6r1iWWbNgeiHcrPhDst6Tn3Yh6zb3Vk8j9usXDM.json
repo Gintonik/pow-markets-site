@@ -1,0 +1,21 @@
+{
+  "name": "Grand Targhee LP · 26.6cm",
+  "symbol": "POW-LP",
+  "description": "LP share of the pool in pow.markets market #13: Will Grand Targhee get at least 26.6 cm of new snow between 2026-12-13 08:00 and 2026-12-16 08:00 (America/Denver)? Redeemable for a share of the pool after the market settles. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/lp.png",
+  "external_url": "https://pow.markets/m/?id=13",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "13"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Grand Targhee"
+    },
+    {
+      "trait_type": "Side",
+      "value": "LP"
+    }
+  ]
+}

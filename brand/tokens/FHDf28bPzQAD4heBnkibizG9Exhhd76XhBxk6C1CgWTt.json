@@ -1,0 +1,21 @@
+{
+  "name": "Sugar Bowl NO · 29.2cm Dec 22",
+  "symbol": "POW-NO",
+  "description": "NO share in pow.markets market #20: Will Sugar Bowl get at least 29.2 cm of new snow between 2026-12-19 08:00 and 2026-12-22 08:00 (America/Los_Angeles)? Pays 1 powUSD if NO. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/no.png",
+  "external_url": "https://pow.markets/m/?id=20",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "20"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Sugar Bowl"
+    },
+    {
+      "trait_type": "Side",
+      "value": "NO"
+    }
+  ]
+}

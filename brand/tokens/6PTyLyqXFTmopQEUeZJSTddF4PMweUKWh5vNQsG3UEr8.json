@@ -1,0 +1,21 @@
+{
+  "name": "Grand Targhee NO · 26.6cm",
+  "symbol": "POW-NO",
+  "description": "NO share in pow.markets market #13: Will Grand Targhee get at least 26.6 cm of new snow between 2026-12-13 08:00 and 2026-12-16 08:00 (America/Denver)? Pays 1 powUSD if NO. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/no.png",
+  "external_url": "https://pow.markets/m/?id=13",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "13"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Grand Targhee"
+    },
+    {
+      "trait_type": "Side",
+      "value": "NO"
+    }
+  ]
+}

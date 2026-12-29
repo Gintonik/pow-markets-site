@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POW Markets: trade the storm</title>
+<meta name="description" content="POW Markets was a month-long experiment: YES/NO markets on big snowstorms, settled on Solana devnet by snow-depth sensors. The code is public.">
+<meta name="theme-color" content="#0E2A47">
+<link rel="canonical" href="https://pow.markets/">
+<meta property="og:title" content="POW Markets: trade the storm">
+<meta property="og:description" content="YES/NO markets on big snowstorms, settled by snow sensors. A December 2026 experiment, now closed. The code is public.">
+<meta property="og:image" content="https://pow.markets/brand/pow-og.jpg">
+<meta property="og:url" content="https://pow.markets/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="last/rubik.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Rubik;font-weight:300 900;font-display:swap;src:url(last/rubik.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(last/mono.woff2) format("woff2")}
+:root{--bg:#0E2A47;--surface:#1A3550;--border:#2E4761;--text:#fff;--text2:#A4B4C3;--ice:#3FA9F5;--yes:#1FA67A;--yest:#79CAAF;--no:#E5484D;--not:#EF9194;--num:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 Rubik,system-ui,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+a{color:var(--ice)}
+a:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:6px}
+.hero{position:relative;overflow:hidden;min-height:min(760px,92vh);display:flex;flex-direction:column}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,42,71,.94) 0,rgba(14,42,71,.8) 36%,rgba(14,42,71,0) 66%),linear-gradient(0deg,var(--bg) 0,rgba(14,42,71,0) 24%)}
+.hero .wrap{position:relative;z-index:1}
+header{padding-top:28px}
+header img{display:block;width:104px;height:auto}
+.pitch{margin-block:auto;padding-block:56px 88px}
+h1{font-weight:900;font-size:clamp(52px,8.4vw,104px);line-height:.94;letter-spacing:-.04em}
+.pitch p{max-width:27em;margin-top:24px;font-size:19px;text-wrap:pretty}
+.pitch p.end{color:var(--text2);margin-top:12px;font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;background:#fff;color:#0E2A47}
+.btn.alt{background:rgba(14,42,71,.7);color:#fff;box-shadow:inset 0 0 0 1.5px #5d7389}
+.btn:hover{background:#DCEBF7}.btn.alt:hover{background:#1A3550}
+section{padding-block:72px 0}
+h2{font-weight:700;font-size:clamp(27px,3.4vw,38px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+.lede{color:var(--text2);max-width:38em;margin-top:12px}
+ol{list-style:none;padding:0;margin-top:32px;border-top:1px solid var(--border)}
+li{display:grid;grid-template-columns:200px 1fr 92px 44px;gap:20px;align-items:center;padding:11px 0;border-bottom:1px solid var(--border)}
+small{display:block;font-size:13px;line-height:1.35;color:var(--text2);font-weight:400}
+.name{font-weight:500;line-height:1.3}
+.track{position:relative;height:16px;border-radius:4px;background:#0B2137}
+.bar{position:absolute;inset:0 auto 0 0;border-radius:4px;background:#EAF2F8}
+.no .bar{background:#6F879D}
+.line{position:absolute;top:-6px;bottom:-6px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ice);box-shadow:0 0 0 2px var(--bg)}
+.num{font-family:var(--num);font-size:15px;text-align:right;line-height:1.3}
+.num b{font-weight:500}.num small{font-size:12px}
+.out{font-weight:700;font-size:14px;text-align:right}
+.yes .out{color:var(--yest)}.no .out{color:var(--not)}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;font-size:14px;color:var(--text2)}
+.key span{display:flex;align-items:center;gap:8px}
+.key i{width:22px;height:12px;border-radius:3px;background:#EAF2F8}
+.key i.l{width:3px;height:18px;background:var(--ice)}
+.trip{margin-top:32px;border-top:1px solid var(--border)}
+.trip div{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--border)}
+.trip dt{font-weight:700;color:var(--ice);font-size:18px;line-height:1.4}
+.trip dd{margin:0;color:var(--text2);max-width:38em;text-wrap:pretty}
+.trip b{display:block;color:#fff;font-size:18px;line-height:1.4;font-weight:700}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:32px}
+h3{font-size:18px;font-weight:700;line-height:1.3}
+.how p{color:var(--text2);margin-top:8px;font-size:16px}
+.code{margin-top:72px;padding:40px;border-radius:24px;background:var(--surface);display:flex;gap:32px;align-items:center;justify-content:space-between}
+.code p{color:var(--text2);margin-top:8px;max-width:34em}
+.code .btn{flex:none}
+footer{padding-block:48px 40px;font-size:13px;color:var(--text2)}
+footer a{color:inherit}
+@media(max-width:760px){
+.hero{min-height:0}.hero>img{object-position:66% 50%}
+.hero::after{background:linear-gradient(0deg,var(--bg) 0,rgba(14,42,71,.86) 62%,rgba(14,42,71,.35) 100%)}
+.pitch{padding-block:150px 40px}
+section{padding-top:56px}
+li{grid-template-columns:1fr auto 40px;gap:6px 14px;padding:14px 0}
+.track{grid-column:1/-1;grid-row:2;height:12px}
+.trip div{grid-template-columns:72px 1fr;gap:14px}
+.how{grid-template-columns:1fr;gap:28px}
+.code{flex-direction:column;align-items:flex-start;padding:28px 24px;margin-top:56px}
+.code .btn{max-width:100%;padding:0 18px;font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="hero">
+<img src="last/storm.webp" width="2880" height="1520" alt="Forecast map of the Christmas 2026 storm, with deep snow along California's Sierra Nevada">
+<header class="wrap"><img src="brand/pow-logo-reversed.svg" width="1000" height="293" alt="POW Markets"></header>
+<div class="wrap pitch">
+<h1>Trade<br>the storm.</h1>
+<p>POW Markets turned big snowstorms into YES/NO questions. Will this resort get this much snow by Saturday? People traded on the answer, and a snow sensor on the mountain decided it.</p>
+<p class="end">It ran on test tokens in December 2026, as an entry in a Solana hackathon. It's closed now, and the code is public.</p>
+<div class="links"><a class="btn" href="https://github.com/Gintonik/powmarkets">See the code on GitHub</a><a class="btn alt" href="https://youtu.be/sb-wDUlWkzI">Watch the 2-minute demo</a></div>
+</div>
+</div>
+<main class="wrap">
+<section>
+<h2>The journey</h2>
+<dl class="trip">
+<div><dt>Before</dt><dd><b>A storm bot</b>It began as a bot that sent an alert when a big storm was coming, to help chase powder. Friends always asked the same thing: will it really snow that much?</dd></div>
+<div><dt>Nov 28</dt><dd><b>First line of code</b>A day later the program was running on Solana's test network.</dd></div>
+<div><dt>Nov 30</dt><dd><b>First market</b>Alta, Utah. Japan and Alaska followed the next day.</dd></div>
+<div><dt>Dec 5</dt><dd><b>First snow results</b>Kurodake in Japan needed 20 cm and got exactly 20. Alyeska in Alaska fell 10 cm short.</dd></div>
+<div><dt>Dec 7</dt><dd><b>The code went public</b>By then, avalanche centres and weather services in North America and Europe had agreed to let us read their stations.</dd></div>
+<div><dt>Dec 12</dt><dd><b>The biggest storm</b>Lech Zürs in Austria measured 92 cm, over an 80 cm line.</dd></div>
+<div><dt>Dec 15</dt><dd><b>It settled itself</b>Dachstein West was the first market to go from station reading to final result with nobody pressing a button.</dd></div>
+<div><dt>Dec 18</dt><dd><b>The last market</b>Sugar Bowl, California. It was number 21.</dd></div>
+<div><dt>Dec 27</dt><dd><b>The end</b>We didn't place in the hackathon. It was still an awesome month of building.</dd></div>
+</dl>
+</section>
+<section>
+<h2>14 storms settled. 6 reached the line.</h2>
+<p class="lede">Each market had a line: the snow needed for YES. This is what was measured at each one.</p>
+<div class="key"><span><i></i>Snow measured</span><span><i class="l"></i>The line</span></div>
+<ol>
+@@ROWS@@</ol>
+<p class="lede">Some YES markets settled as soon as the line was reached, so later snow isn't counted. Seven more markets were still unsettled when the project stopped.</p>
+</section>
+<section>
+<h2>How it worked</h2>
+<div class="how">
+<div><h3>Every storm got its own market</h3><p>A scout watched forecasts and snow stations across three continents. Four weather models, corrected with station history, set the line and the opening price.</p></div>
+<div><h3>The crowd set the odds</h3><p>YES and NO shares traded from 1¢ to 99¢ against an automated market maker on Solana. Each winning share paid $1 in test tokens.</p></div>
+<div><h3>Sensors settled it</h3><p>Three independent checkers read the station, and two had to sign the same result. Then anyone had two hours to challenge it. Some markets were settled by hand from the same station readings.</p></div>
+</div>
+</section>
+<div class="code"><div><h2>Take a look inside</h2><p>The Solana program, the snow-station readers, the pricing and the website are all in one repository, with the full spec.</p></div><a class="btn" href="https://github.com/Gintonik/powmarkets">github.com/Gintonik/powmarkets</a></div>
+</main>
+<footer class="wrap">Map: <a href="https://openfreemap.org">OpenFreeMap</a>, © OpenMapTiles, data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, OpenSkiMap. Terrain: Mapzen. Snowfall: based on data and products of ECMWF (CC BY 4.0).</footer>
+</body>
+</html>

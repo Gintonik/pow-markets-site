@@ -1,0 +1,21 @@
+{
+  "name": "Mt. Baker LP · 64.7cm Dec 20",
+  "symbol": "POW-LP",
+  "description": "LP share of the pool in pow.markets market #16: Will Mt. Baker get at least 64.7 cm of new snow between 2026-12-16 08:00 and 2026-12-20 08:00 (America/Los_Angeles)? Redeemable for a share of the pool after the market settles. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/lp.png",
+  "external_url": "https://pow.markets/m/?id=16",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "16"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Mt. Baker"
+    },
+    {
+      "trait_type": "Side",
+      "value": "LP"
+    }
+  ]
+}

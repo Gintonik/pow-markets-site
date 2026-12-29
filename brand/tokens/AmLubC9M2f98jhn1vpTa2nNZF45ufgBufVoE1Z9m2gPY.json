@@ -1,0 +1,21 @@
+{
+  "name": "Crans-Montana YES · 30cm Dec 12",
+  "symbol": "POW-YES",
+  "description": "YES share in pow.markets market #10: Will Crans-Montana get at least 30 cm of new snow between 2026-12-10 08:00 and 2026-12-12 08:00 (Europe/Zurich)? Pays 1 powUSD if YES. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/yes.png",
+  "external_url": "https://pow.markets/m/?id=10",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "10"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Crans-Montana"
+    },
+    {
+      "trait_type": "Side",
+      "value": "YES"
+    }
+  ]
+}

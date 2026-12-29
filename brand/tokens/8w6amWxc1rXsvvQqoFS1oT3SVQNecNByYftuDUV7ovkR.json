@@ -1,0 +1,21 @@
+{
+  "name": "White Pass LP · 54.6cm Dec 20",
+  "symbol": "POW-LP",
+  "description": "LP share of the pool in pow.markets market #14: Will White Pass get at least 54.6 cm of new snow between 2026-12-16 08:00 and 2026-12-20 08:00 (America/Los_Angeles)? Redeemable for a share of the pool after the market settles. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/lp.png",
+  "external_url": "https://pow.markets/m/?id=14",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "14"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "White Pass"
+    },
+    {
+      "trait_type": "Side",
+      "value": "LP"
+    }
+  ]
+}

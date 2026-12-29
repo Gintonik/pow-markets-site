@@ -1,0 +1,21 @@
+{
+  "name": "Dachstein West NO · 45cm Dec 15",
+  "symbol": "POW-NO",
+  "description": "NO share in pow.markets market #12: Will Dachstein West get at least 45 cm of new snow between 2026-12-13 08:00 and 2026-12-15 08:00 (Europe/Vienna)? Pays 1 powUSD if NO. Devnet test token, no real value.",
+  "image": "https://pow.markets/brand/tokens/no.png",
+  "external_url": "https://pow.markets/m/?id=12",
+  "attributes": [
+    {
+      "trait_type": "Market id",
+      "value": "12"
+    },
+    {
+      "trait_type": "Resort",
+      "value": "Dachstein West"
+    },
+    {
+      "trait_type": "Side",
+      "value": "NO"
+    }
+  ]
+}
